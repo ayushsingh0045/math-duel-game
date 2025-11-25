@@ -1,0 +1,91 @@
+:root{
+  --bg:#f7f9fc;
+  --card:#fff;
+  --accent:#2b6df6;
+  --muted:#666;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#111;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:24px;
+}
+header{ text-align:center; margin-bottom:18px;}
+h1{margin:0; font-size:1.6rem;}
+.subtitle{margin:6px 0 0; color:var(--muted); font-size:0.95rem}
+
+main{
+  width:100%;
+  max-width:1100px;
+  display:grid;
+  grid-template-columns:260px 1fr;
+  gap:18px;
+  align-items:start;
+}
+
+.menu{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:12px;
+  box-shadow:0 8px 20px rgba(20,20,50,0.06);
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.menu button{
+  padding:10px 12px;
+  border-radius:8px;
+  border:1px solid #eee;
+  background:transparent;
+  cursor:pointer;
+  text-align:left;
+  font-weight:600;
+}
+.menu button:hover{ background:rgba(43,109,246,0.06) }
+
+.game-area{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:16px;
+  box-shadow:0 8px 20px rgba(20,20,50,0.06);
+  min-height:420px;
+}
+.game-header{ display:flex; align-items:center; gap:12px; margin-bottom:8px; }
+.back-btn{
+  padding:8px 10px;
+  border-radius:8px;
+  border:1px solid #ddd;
+  background:#fff;
+  cursor:pointer;
+}
+#gameTitle{ margin:0; font-size:1.15rem }
+
+.game-container{
+  padding-top:6px;
+  min-height:350px;
+}
+
+/* small utility */
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.card{
+  background:#fff;
+  border-radius:10px;
+  padding:12px;
+  box-shadow:0 6px 12px rgba(10,10,40,0.04);
+}
+.center{display:flex;align-items:center;justify-content:center}
+.hint{color:var(--muted);}
+
+/* responsive */
+@media (max-width:880px){
+  main{grid-template-columns:1fr; padding-bottom:40px}
+  .menu{order:2}
+  .game-area{order:1}
+}

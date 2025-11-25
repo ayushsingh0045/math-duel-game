@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Interactive JS Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Interactive JavaScript Games</h1>
+    <p class="subtitle">Play any of the 8 mini-games — learn JavaScript concepts while having fun!</p>
+  </header>
+
+  <main>
+    <nav id="gameMenu" class="menu">
+      <button data-game="gun-water-snake">Gun - Water - Snake</button>
+      <button data-game="rock-paper-scissors">Rock Paper Scissors</button>
+      <button data-game="guess-number">Guess the Number</button>
+      <button data-game="odd-even">Odd or Even</button>
+      <button data-game="math-duel">Math Duel</button>
+      <button data-game="color-match">Color Match</button>
+      <button data-game="number-memory">Number Memory</button>
+      <button data-game="freeze-move">Freeze or Move</button>
+    </nav>
+
+    <section id="gameArea" class="game-area">
+      <div id="gameHeader" class="game-header">
+        <button id="backBtn" class="back-btn" hidden>← Back</button>
+        <h2 id="gameTitle">Choose a game</h2>
+      </div>
+      <div id="gameContainer" class="game-container">
+        <p class="hint">Select a game from the menu to start.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Built from design spec — 8 interactive games. See design doc for details. :contentReference[oaicite:1]{index=1}</small>
+  </footer>
+
+  <script src="script.js"></script>
+  <!-- Game modules are loaded dynamically by main.js -->
+</body>
+</html>
